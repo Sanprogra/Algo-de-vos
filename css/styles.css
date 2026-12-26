@@ -5,3 +5,80 @@
 @import url("./pages/gallery.css");
 @import url("./pages/contact.css");
 
+/* Diseño Responsivo para pantallas móviles (hasta 768px / 360px) */
+@media (max-width: 768px) {
+    header {
+        position: static;
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 1rem;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.2rem;
+    }
+
+    nav a {
+        font-size: 1.4rem;
+        font-weight: bold;
+        color: var(--color-violeta);
+    }
+
+    .logo-principal {
+        font-size: 4rem;
+    }
+
+    .logo-secundario {
+        font-size: 2rem;
+        margin-left: 4.2rem;
+        margin-top: -1.2rem;
+    }
+
+    #inicio .titulo-inicio .logo-principal {
+        font-size: 4rem;
+    }
+
+    #inicio .titulo-inicio .logo-secundario {
+        font-size: 2rem;
+        margin-left: 4rem;
+        margin-top: -1.2rem;
+    }
+
+    #productos h2 {
+        font-size: 2.2rem;
+        margin-top: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    #productos article {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    #productos article img {
+        height: 340px;
+    }
+
+    .galeria-contenedor {
+        padding: 0;
+    }
+
+    #contacto h2 {
+        font-size: 2.2rem;
+        letter-spacing: 0.15rem;
+    }
+
+    .opciones-contacto {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+
+    #contacto-email {
+        margin-left: 1rem;
+    }
+}
