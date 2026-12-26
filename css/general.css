@@ -1,0 +1,192 @@
+/* Variables globales de color */
+:root {
+    --color-violeta: #8064A2;
+    --color-violeta-oscuro: #4a3563;
+    --color-beige: #f3ebdd;
+    --color-tiza: #F8F5ED;
+    --color-texto: #4a3563;
+}
+
+
+/* Reseteo y Box Model */
+* { 
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+   scroll-behavior: smooth; 
+}
+
+
+/* Estilos generales del cuerpo y tipografía */
+body {
+    font-family: "Annie Use Your Telescope", sans-serif;
+    background-color: var(--color-tiza);
+    color: var(--color-texto);
+    font-weight: bold;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}  
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-violeta);
+}
+
+
+/* Encabezado compacto y fijo al hacer scroll */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4rem 3rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--color-tiza);
+    border-bottom: 1px solid rgba(128, 100, 162, 0.2);
+} 
+
+nav {
+    display: contents;
+}
+
+nav ul {
+     display: contents;
+     list-style: none;
+}
+
+nav a {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 0.15rem;
+    color: var(--color-violeta);
+}
+
+
+/* Estilos del logotipo de la marca */
+.logo {
+    display: inline-flex;
+    flex-direction: column;
+    text-decoration: none;
+    width: fit-content;
+}
+
+.logo-principal {
+    font-family: 'Corinthia', cursive;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 3.5rem;
+    line-height: 0.9;
+}
+
+.logo-secundario {
+    font-family: 'Edwardian Script ITC', cursive;
+    font-size: 1.8rem;
+    margin-left: 3.8rem;
+    margin-top: -1rem;
+    letter-spacing: 1.5px;
+    color: #544948;
+}
+
+
+/* Estilos del pie de página */
+footer { 
+    background-color: var(--color-beige);
+    color: var(--color-texto);
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+    border-top: 1px solid rgba(128, 100, 162, 0.25);
+    font-size: 1.1rem;
+}
+
+
+/* Iconos y enlaces de redes sociales en el pie de página */
+.redes-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.redes-footer a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-violeta);
+    font-weight: bold;
+}
+
+
+/* Diseño Responsivo para pantallas móviles (hasta 768px / 360px) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 1rem;
+        position: static;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.2rem;
+        display: flex;
+    }
+
+    nav a {
+        font-size: 1.4rem;
+        font-weight: bold;
+        color: var(--color-violeta);
+    }
+
+    .logo-principal {
+        font-size: 4rem;
+    }
+
+    .logo-secundario {
+        font-size: 2rem;
+        margin-left: 4.2rem;
+        margin-top: -1.2rem;
+    }
+
+     #contacto h2 {
+        font-size: 2.2rem;
+        letter-spacing: 0.15rem;
+    }
+
+    .opciones-contacto {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    #contacto-email {
+        margin-left: 0;
+    }
+
+    .galeria-contenedor {
+        padding: 0;
+    }
+
+    #inicio .titulo-inicio .logo-principal {
+        font-size: 3.8rem;
+    }
+
+    #inicio .titulo-inicio .logo-secundario {
+        font-size: 2rem;
+        margin-left: 4rem;
+        margin-top: -1.1rem;
+    }
+
+}

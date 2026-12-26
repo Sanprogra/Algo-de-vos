@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algo de vos | Indumentaria femenina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Corinthia&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    
+    <!-- Encabezado y navegación principal -->
+    <header>
+        <a href="#inicio" class="logo">
+            <span class="logo-principal">Algo de vos</span>
+            <span class="logo-secundario">Riffle Jeans</span>
+        </a>
+        <nav> 
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+     
+    <main>
+        <!-- Sección Hero (Inicio) -->
+        <section id="inicio">
+          <div class="hero-contenido">
+
+            <h1 class="titulo-inicio">
+                <span class="logo-principal">Algo de vos</span>
+                <span class="logo-secundario">Riffle Jeans</span>
+            </h1>
+            <p>
+                En Algo de vos encontrarás indumentaria femenina, con diseños, calidad
+                y comodidad para acompañarte en cada temporada.
+                Descubrí nuestros Denim Riffle Jeans y las últimas tendencias en moda.
+            </p>
+
+            <a href="#productos">Ver productos</a>
+            
+           </div>
+        </section>
+        
+        <!-- Sección de Tarjetas (Productos) -->
+        <section id="productos">
+            <h2>Nuestros productos</h2>
+            <article>
+                <img src="./assets/img/jeans-riffle.jpg" alt="Denim Riffle Jeans">
+                <h3>Denim Riffle Jeans</h3>
+                <p>
+                   Jeans que inspiran, te hacen única y son ideales 
+                   para acompañar las tendencias en cada temporada. 
+                </p>
+                            
+                <a href="#contacto">Consultar producto</a>
+            </article>
+
+            <article>
+                <img src="./assets/img/remeras-blusas.jpg" alt="Remeras y Blusas">
+                <h3>Remeras y Blusas</h3>
+                <p>
+                    Las infaltables para terminar de lookearte con estilo.
+                </p>
+
+                <a href="#contacto">Consultar productos</a>
+            </article>
+
+            <article>
+                <img src="./assets/img/otras-prendas.jpeg" alt="Más prendas">
+                <h3>Otras prendas</h3>
+                <p>
+                    Descubrí qué más tenemos para vos; shorts, saquitos, blazer, vestidos y mucho más.
+                </p>
+                <a href="#contacto">Consultar producto</a>
+            </article>
+        </section>
+
+        <!-- Sección de Galería -->
+        <section id="galeria">
+            <h2>Nuestra colección</h2>
+            <div class="galeria-contenedor">
+
+                <img src="./assets/img/vest-corto.jpg" alt="Vestido corto, 3 capas, color verde con ajuste en cintura">
+                <img src="./assets/img/muscu-short.jpg" alt="Musculosa de morley corta color verde pasto y short de jeans color oxidodesflecado">
+                <img src="./assets/img/monito.jpg" alt="Monito corto rayado con tiras finas brillo">
+                <img src="./assets/img/short-blu.jpg" alt="Blusa de vestir con tira delantera con brillo y short de jeans desfelcado azul des">
+                <img src="./assets/img/pant-ray-lino.jpg" alt="Pantalon de lino rayado">
+                <img src="./assets/img/pant-ray-creep.jpeg" alt="Pantalon verde agua de creep rayado con lineas finas negras">
+                <img src="./assets/img/jeans-rect.jpg" alt="Jeans recto elastizado corto, azul clasico">
+                <img src="./assets/img/palaz.jpg" alt="Palazo de fibrana estampada">
+                <img src="./assets/img/vest-neg-br.jpg" alt="Vestido de tiritas corto, con brillo leve plateado">
+
+            </div>
+        </section>
+
+          <!-- Sección de Contacto (Formulario) -->
+        <section id="contacto"> 
+            <h2>Contactanos</h2>
+            <form >
+                <label for="nombre">Nombre y Apellido:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+
+                <label for="consulta">Envianos tu consulta:</label>
+                <textarea name="consulta" id="consulta" required></textarea>
+
+                <label for="producto">¿Qué prenda necesitas en tu closet?</label>
+                <select name="producto" id="producto" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="Jeans">Jeans Riffle</option>
+                    <option value="remeras">Remeras y Blusas</option>
+                    <option value="otros">Otras prendas</option>
+                </select>
+
+                <p class="titulo-contacto">¿Cómo te podemos contactar?</p>
+               <div class="opciones-contacto">
+        
+                    <input type="radio" id="contacto-whatsapp" name="contacto" value="whatsapp">
+                    <label for="contacto-whatsapp">WhatsApp</label>
+            
+                    <input type="radio" id="contacto-email" name="contacto" value="email">
+                    <label for="contacto-email">Correo electrónico</label>
+    
+               </div>
+
+                <button type="submit">Enviar consulta</button>
+                <button type="reset">Limpiar formulario</button>
+
+            </form>
+        </section>
+    </main> 
+    
+    <!-- Pie de página con íconos SVG de redes sociales -->
+    <footer>
+        
+       <div class="redes-footer">
+           <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Algo de vos">
+               <svg xmlns="http://w3.org" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+               </svg>
+               <span>Instagram</span>
+            </a>
+
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Algo de vos">
+               <svg xmlns="http://w3.org" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+               </svg>
+               <span>Facebook</span>
+            </a>
+       </div>
+     <p>&copy; 2026 Algo de vos. Todos los derechos reservados.</p>
+
+    </footer>
+
+</body>
+</html>
