@@ -43,7 +43,7 @@ a {
 }
 
 
-/* Encabezado compacto y fijo al hacer scroll */
+/* Encabezado compacto y fijo al hacer scroll (Para mantener visual la cabecera de accesos)*/
 header {
     display: flex;
     justify-content: space-between;
